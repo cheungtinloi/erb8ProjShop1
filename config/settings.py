@@ -104,7 +104,7 @@ WSGI_APPLICATION = 'config.wsgi.application'
 DATABASES = {
     "default": {
         "ENGINE": "django.db.backends.postgresql",
-        "NAME": "erb8shop2",
+        "NAME": "erb8shop1",
         "USER": "postgres",
         "PASSWORD": "1111",
         "HOST": "localhost",
@@ -189,3 +189,8 @@ EMAIL_PORT = 587
 EMAIL_USE_TLS = True
 EMAIL_HOST_USER = os.getenv('EMAIL_USER')
 EMAIL_HOST_PASSWORD = os.getenv('EMAIL_PASS')
+
+
+# Disable prefixing relative URLs with request.build_absolute_uri().
+# Instead, handle them as absolute file paths.
+WEASYPRINT_BASEURL = '/'
